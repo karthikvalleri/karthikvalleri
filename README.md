@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm Karthik Valleri 👋
 
-<!--
-**karthikvalleri/karthikvalleri** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Data Engineer · Bengaluru, India**
 
-Here are some ideas to get you started:
+I work at **Daimler Truck Innovation Center India Private Limited**, building my expertise across Azure data services, data processing, and SQL.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[![Explore my project](https://img.shields.io/badge/Explore-Data_Engineering_Journey-0078D4?style=for-the-badge&logo=github)](https://github.com/karthikvalleri/Data-Engineering-Journey)
+
+## What I work with
+
+`Azure` · `Azure Data Factory` · `Azure Databricks` · `PySpark` · `SQL`
+
+<details>
+<summary>Explore my toolkit</summary>
+
+| Area | Tools |
+| --- | --- |
+| Cloud | Azure |
+| Data orchestration | Azure Data Factory |
+| Data engineering | Azure Databricks, PySpark |
+| Querying | SQL |
+
+</details>
+
+## Featured project
+
+### [Data Engineering Journey](https://github.com/karthikvalleri/Data-Engineering-Journey)
+
+Explore my public data engineering project and its source code.
+
+---
+
+<sub>Thanks for stopping by — explore the project above to see what I'm working on.</sub>
